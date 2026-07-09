@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Generated output
+expression_raw.csv
+expression_clean.csv
+sample_metadata.csv
+
+# Windows metadata
+*:Zone.Identifier
